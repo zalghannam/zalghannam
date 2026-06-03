@@ -1,0 +1,3 @@
+id,sku,name,price,quantity,status,metadata_title,metadata_description
+,RIM-001,Sample Product One,149,25,sale,Sample Product One | rimair.co,High-quality sample product available now at rimair.co.
+,RIM-002,Sample Product Two,89,50,sale,Sample Product Two | rimair.co,Discover Sample Product Two at rimair.co with fast shipping.

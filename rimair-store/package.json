@@ -1,0 +1,22 @@
+{
+  "name": "rimair-store-ops",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Store operations & automation for the rimair.co Salla store (catalog-focused).",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "products:list": "node scripts/list-products.js",
+    "products:export": "node scripts/export-products.js",
+    "products:import": "node scripts/import-products.js",
+    "products:seo": "node scripts/update-seo.js",
+    "categories:list": "node scripts/list-categories.js"
+  },
+  "dependencies": {
+    "csv-parse": "^5.5.6",
+    "csv-stringify": "^6.5.0",
+    "dotenv": "^16.4.5"
+  }
+}
